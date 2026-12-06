@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Verso docstrings pilot: before and after</title>
+<style>body{margin:0;font-family:sans-serif}header{padding:6px 12px;background:#eee}.row{display:flex;height:calc(100vh - 40px)}.row iframe{flex:1;border:0;border-left:1px solid #ccc}</style></head>
+<body><header>Page: <select id="p"><option value="TauCeti/AlgebraicGeometry/AdicSpace/Spa/TensorProduct/Rational/Localization.html">Adic spaces: rational localisations (maths typeset, citations)</option>
+<option value="TauCeti/NumberTheory/ModularForms/DedekindEta/DedekindSum.html">Dedekind sums (maths typeset)</option>
+<option value="TauCeti/Analysis/SpecialFunctions/Gamma/Stirling/Archimedean.html">Stirling's formula (maths typeset)</option>
+<option value="TauCeti/AlgebraicGeometry/EllipticCurve/DivisionPolynomial/ZSMul.html">Division polynomials (checked Lean terms with hovers)</option>
+<option value="TauCeti/Analysis/SpecialFunctions/Pow/Complex.html">Complex powers (checked Lean terms)</option>
+<option value="TauCeti/NumberTheory/LFunctions/DedekindZeta/LeadingTerm.html">Dedekind zeta leading term (citations)</option>
+<option value="TauCeti/AlgebraicTopology/CyclicCategory/Duality.html">Cyclic category duality (citations)</option>
+<option value="TauCeti/RingTheory/PowerSeries/Weierstrass/Schwarz.html">Weierstrass preparation (code blocks)</option>
+<option value="TauCeti/NumberTheory/Padics/IntegerGrid.html">p-adic integer grid (code blocks)</option>
+<option value="TauCeti/AlgebraicGeometry/Curves/StableReduction/NumericalType/ProperSubgraph.html">Stable reduction (links)</option>
+<option value="TauCeti/Geometry/Symplectic/Floer/Compactness/Bubbling.html">Floer bubbling (large file)</option>
+<option value="TauCeti/AlgebraicGeometry/Cohomology/ProjectiveSpace/HigherCohomology.html">Projective space cohomology (private declarations)</option>
+<option value="TauCeti/RingTheory/WittVector/Ideal/Basic.html">Witt vector ideals (inherit_doc)</option>
+<option value="TauCeti/RingTheory/MatlisDuality/Endomorphism.html">Matlis duality</option>
+<option value="TauCeti/SetTheory/Descriptive/Tree/Order.html">Descriptive set theory trees</option>
+<option value="TauCeti/Topology/Algebra/Nonarchimedean/Pi.html">Nonarchimedean products</option>
+<option value="TauCeti/AlgebraicGeometry/EllipticCurve/TateAlgorithm/WorkedExamples.html">Tate's algorithm examples (tables: not yet done well)</option>
+<option value="TauCeti/RepresentationTheory/CharacterTable/GL2/Field/Three.html">GL2(F3) character table (tables: not yet done well)</option></select> &nbsp; Left: Markdown docstrings (current site) &nbsp;|&nbsp; Right: converted to Verso docstrings &nbsp; <a id="l" href="#">open left</a> · <a id="r" href="#">open right</a> · <a href="index.html">FullCartan comparison</a></header>
+<div class="row"><iframe id="a"></iframe><iframe id="b"></iframe></div>
+<script>
+const s=document.getElementById("p");
+function show(){const v=s.value;document.getElementById("a").src="pilot-before/"+v;document.getElementById("b").src="pilot-after/"+v;
+document.getElementById("l").href="pilot-before/"+v;document.getElementById("r").href="pilot-after/"+v;history.replaceState(null,"","#"+v);}
+if(location.hash.length>1)s.value=location.hash.slice(1);
+s.onchange=show;show();
+</script></body></html>
